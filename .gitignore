@@ -221,3 +221,104 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#additions proposed by LLM and not independently verified
+
+
+# ============================================================
+# ADDITIONAL PROJECT-SPECIFIC GUARDRAILS
+# VS Code | Jupyter | Data Science | Machine Learning
+# ============================================================
+
+# Environment variables
+.env.*
+!.env.example
+!.env.template
+
+# Secrets and credentials
+secrets/
+credentials/
+*.secret
+*.secrets
+credentials.json
+secrets.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.code-workspace
+
+# Jupyter
+*/.ipynb_checkpoints/
+
+# Machine Learning models
+models/
+model/
+checkpoints/
+artifacts/
+
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.pb
+*.safetensors
+*.tflite
+*.weights
+*.pkl
+*.pickle
+*.joblib
+*.model
+
+# ML experiment tracking and caches
+wandb/
+mlruns/
+lightning_logs/
+.tensorflow/
+.torch/
+
+# Generated datasets
+data/raw/
+data/interim/
+data/processed/
+datasets/
+generated_data/
+
+*.npy
+*.npz
+*.parquet
+*.feather
+*.arrow
+
+# Logs and temporary files
+logs/
+log/
+*.log.*
+*.trace
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+*.rej
+*~
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Additional caches
+.cache/
+.ruff_cache/
