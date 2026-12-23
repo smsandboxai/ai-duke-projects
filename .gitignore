@@ -322,3 +322,22 @@ log/
 # Additional caches
 .cache/
 .ruff_cache/
+
+
+# Python virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
