@@ -1,0 +1,32 @@
+[
+    {
+        "requirement_id": "FR-001",
+        "feature": "Provide a Guided Business Problem Analysis Module with step-by-step prompts and templates.",
+        "priority": "high",
+        "order": 1
+    },
+    {
+        "requirement_id": "FR-002",
+        "feature": "Include Persona Identification and Pain Point Mapping tools to define user personas and capture pain points.",
+        "priority": "high",
+        "order": 2
+    },
+    {
+        "requirement_id": "FR-003",
+        "feature": "Offer an Idea Generation and Prioritization Framework with collaborative brainstorming, scoring, and ranking features.",
+        "priority": "high",
+        "order": 3
+    },
+    {
+        "requirement_id": "FR-004",
+        "feature": "Implement a Feature Prioritization Matrix with visual tools like value vs. effort matrix.",
+        "priority": "high",
+        "order": 4
+    },
+    {
+        "requirement_id": "FR-005",
+        "feature": "Provide an Automated Proposal Builder to generate customizable product proposals summarizing analysis and prioritization.",
+        "priority": "high",
+        "order": 5
+    }
+]
