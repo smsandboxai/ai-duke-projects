@@ -7,6 +7,7 @@ Notebook-based prototypes for AI-assisted product discovery and planning.
 - Task 1 `product_discovery_agent.ipynb` explores product discovery with LangChain.
 - Task 2 `product_planning_workflow.ipynb` explores product planning with LangChain and LangGraph.
 - Task 3 `Task_3.ipynb` runs Product Analysis, Solution Design, and Product Manager agents concurrently. The Product Manager waits for both specialist results, then creates a final product strategy.
+- Task 4 `compare_frameworks.ipnb` compares the three previous approach to the Agentic AI implementation
 - `designing_the_workflow.md` describes the workflow design.
 - `wf_output_files/` contains the JSON planning inputs used by `Task_3.ipynb`.
 
@@ -36,9 +37,9 @@ Copy `.env.example` to `.env` and fill in the Azure settings:
 
 Use your Azure OpenAI deployment name for `AZURE_DEPLOYMENT_NAME`. `AZURE_BASE_URL` can be the Azure resource endpoint or its `/openai/v1` endpoint. `AZURE_API_VERSION` is used with the resource endpoint form; `/openai/v1` does not require it. Keep `.env` private; it is excluded from Git.
 
-## Run Task 3
+## Run Tasks one by one as they consume inputs from previous tasks
 
-Open `Task_3.ipynb`, restart the kernel, and run all cells. The generated files will be in `product_strategy_output/`:
+Before running `Task_3.ipynb`, restart the kernel, and run all cells. The generated files will be in `product_strategy_output/`:
 
 - `product_analysis.json`
 - `solution_design.json`
