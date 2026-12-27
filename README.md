@@ -1,12 +1,12 @@
-# AI Duke Projects
+# Assessment Project
 
 Notebook-based prototypes for AI-assisted product discovery and planning.
 
 ## Project contents
 
-- `Task_3.ipynb` runs Product Analysis, Solution Design, and Product Manager agents concurrently. The Product Manager waits for both specialist results, then creates a final product strategy.
-- `product_discovery_agent.ipynb` explores product discovery with LangChain.
-- `product_planning_workflow.ipynb` explores product planning with LangChain and LangGraph.
+- Task 1 `product_discovery_agent.ipynb` explores product discovery with LangChain.
+- Task 2 `product_planning_workflow.ipynb` explores product planning with LangChain and LangGraph.
+- Task 3 `Task_3.ipynb` runs Product Analysis, Solution Design, and Product Manager agents concurrently. The Product Manager waits for both specialist results, then creates a final product strategy.
 - `designing_the_workflow.md` describes the workflow design.
 - `wf_output_files/` contains the JSON planning inputs used by `Task_3.ipynb`.
 
